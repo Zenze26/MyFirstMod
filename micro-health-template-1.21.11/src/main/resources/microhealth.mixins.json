@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "microhealth.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EntityRenderDispatcherMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

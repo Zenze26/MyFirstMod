@@ -1,0 +1,21 @@
+{
+    "schemaVersion": 1,
+    "id": "micro-health",
+    "version": "1.0.0",
+    "name": "Micro Health",
+    "description": "Una UI minimale e ultra-leggera per la vita dei mob.",
+    "authors": ["Me!"],
+    "contact": {},
+    "license": "CC0-1.0",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "microhealth.MicroHealthClient"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=0.18.4",
+        "minecraft": "~1.21.11",
+        "java": ">=21"
+    }
+}

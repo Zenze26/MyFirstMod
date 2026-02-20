@@ -1,0 +1,27 @@
+plugins {
+    id 'fabric-loom' version '1.15.4'
+}
+
+version = "1.0.0"
+group = "microhealth"
+
+repositories {
+    mavenCentral()
+    maven { url = "https://maven.fabricmc.net/" }
+}
+
+dependencies {
+    // Scarica Minecraft 1.21.11
+    minecraft "com.mojang:minecraft:1.21.11"
+    // Scarica il dizionario corretto
+    mappings "net.fabricmc:yarn:1.21.11+build.4:v2"
+    // Scarica il Loader
+    modImplementation "net.fabricmc:fabric-loader:0.18.4"
+    
+    // Scarica ESCLUSIVAMENTE il modulo grafico di Fabric (evitando i crash di Indigo)
+    modImplementation fabricApi.module("fabric-rendering-v1", "0.141.3+1.21.11")
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+}
